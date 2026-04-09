@@ -1,0 +1,15 @@
+body {
+    background-color: #f4f4f4;
+    font-family: 'Arial', sans-serif;
+}
+
+.card {
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Efecto al pasar el mouse sobre las tarjetas */
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #f99e1a; /* Naranja de Overwatch */
+}
